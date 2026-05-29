@@ -1,0 +1,2 @@
+# AlphaTEMA
+ai judge stocks
